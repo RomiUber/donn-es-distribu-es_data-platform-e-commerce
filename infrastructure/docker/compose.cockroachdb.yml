@@ -1,0 +1,14 @@
+services:
+  cockroachdb:
+    image: cockroachdb/cockroach@sha256:4f6ce1f246b7026d0040506ba51250393558c29f7b9812907e3ca811117d2fb2
+    entrypoint: ["/cockroach/cockroach"]
+    command: start-single-node --insecure --http-addr=0.0.0.0:8080 --listen-addr=0.0.0.0:26257 --cache=256MiB --max-sql-memory=256MiB
+    ports:
+      - "127.0.0.1:26257:26257"
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - cockroach_data:/cockroach/cockroach-data
+      - ../../stockage/cockroachdb:/projet:ro
+
+volumes:
+  cockroach_data:
