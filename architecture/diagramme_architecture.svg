@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="880" viewBox="0 0 1200 880" role="img" aria-labelledby="title desc">
+  <title id="title">Architecture de la plateforme e-commerce</title>
+  <desc id="desc">Le générateur alimente Cassandra, CockroachDB et Kafka. Cassandra et CockroachDB alimentent Bronze, qui alimente Spark Batch. Kafka alimente Spark Structured Streaming et un archivage prévu en Bronze. Les deux traitements alimentent Silver, puis Gold et les requêtes.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#435772"/></marker>
+  </defs>
+  <rect width="1200" height="880" fill="#fff"/>
+  <g fill="none" stroke="#435772" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M600 90 V120 H195 V165"/><path d="M600 90 V165"/><path d="M600 90 V120 H1000 V165"/>
+    <path d="M195 235 V285 H440 V330"/><path d="M600 235 V285 H440 V330"/>
+    <path d="M440 400 V465"/><path d="M1000 235 V465"/>
+    <path d="M1000 235 V300 H565 V365" stroke-dasharray="8 7"/>
+    <path d="M440 535 V575 H600 V610"/><path d="M1000 535 V575 H600 V610"/>
+    <path d="M600 680 V725"/><path d="M600 785 V820"/>
+  </g>
+  <g fill="#f2f6ff" stroke="#536c99" stroke-width="2">
+    <rect x="475" y="30" width="250" height="60" rx="8"/>
+    <rect x="65" y="165" width="260" height="70" rx="8"/>
+    <rect x="410" y="165" width="380" height="70" rx="8"/>
+    <rect x="865" y="165" width="270" height="70" rx="8"/>
+    <rect x="315" y="330" width="250" height="70" rx="8"/>
+    <rect x="315" y="465" width="250" height="70" rx="8"/>
+    <rect x="825" y="465" width="350" height="70" rx="8"/>
+    <rect x="440" y="610" width="320" height="70" rx="8"/>
+    <rect x="440" y="725" width="320" height="60" rx="8"/>
+    <rect x="460" y="820" width="280" height="50" rx="8"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="20" fill="#172640" text-anchor="middle">
+    <text x="600" y="67">Générateur de données</text>
+    <text x="195" y="207">Cassandra : interactions</text>
+    <text x="600" y="207">CockroachDB : commandes et paiements</text>
+    <text x="1000" y="207">Kafka : événements</text>
+    <text x="440" y="372">Bronze : données brutes</text>
+    <text x="440" y="507">Spark Batch</text>
+    <text x="1000" y="507">Spark Structured Streaming</text>
+    <text x="600" y="652">Silver : données nettoyées</text>
+    <text x="600" y="763">Gold : indicateurs métier</text>
+    <text x="600" y="852">Requêtes et résultats</text>
+  </g>
+  <rect x="653" y="286" width="270" height="28" fill="#fff"/>
+  <text x="788" y="306" font-family="Arial, sans-serif" font-size="18" fill="#435772" text-anchor="middle">Archivage à mettre en place</text>
+</svg>
