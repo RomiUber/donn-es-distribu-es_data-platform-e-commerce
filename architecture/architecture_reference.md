@@ -24,7 +24,7 @@ flowchart TD
     GO --> R[Requêtes et résultats]
 ```
 
-[Voir l'image du diagramme](diagramme_architecture.svg).
+[Voir l'image de l'architecture actuellement réalisée](diagramme_architecture.svg). Elle distingue les parcours batch et streaming et précise les liens qui restent à construire ; le diagramme ci-dessus représente la proposition initiale.
 
 Le générateur historique fourni produit aussi des fichiers locaux : ils pourront être chargés dans les bases puis exportés vers Bronze. Les modalités précises de chargement, d'export et de rejeu seront documentées lors de leur implémentation. Le flux Kafka est consommé directement par Spark Streaming. Pour permettre son rejeu au-delà de la rétention Kafka, prévoir également son archivage brut en Bronze et tester ce parcours ; une lecture directe de Kafka seule ne fournit pas cet archivage.
 

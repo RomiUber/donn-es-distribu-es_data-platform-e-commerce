@@ -1,0 +1,39 @@
+{
+  "brut_par_topic": {
+    "clicks": 1404,
+    "orders": 51,
+    "payments": 46
+  },
+  "brut_lignes": 1501,
+  "brut_offsets_distincts": 1501,
+  "silver_clics": 1401,
+  "silver_clics_ids_distincts": 1401,
+  "silver_paiements": 45,
+  "silver_paiements_ids_distincts": 45,
+  "TEST-ETAPE9-DOUBLON": {
+    "bronze": 2,
+    "silver": 1
+  },
+  "TEST-ETAPE9-INVALIDE": {
+    "bronze": 1,
+    "silver": 0
+  },
+  "TEST-ETAPE9-TARDIF": {
+    "bronze": 1,
+    "silver": 0
+  },
+  "TEST-ETAPE9-PAIEMENT": {
+    "bronze": 2,
+    "silver": 1
+  },
+  "gold_clics_par_produit_1min_lignes": 1144,
+  "gold_clics_par_produit_1min_latence_calcul_s": {
+    "min": 231.28199982643127,
+    "max": 358.9409999847412
+  },
+  "gold_paiements_5min_lignes": 1,
+  "gold_paiements_5min_latence_calcul_s": {
+    "min": 327.8029999732971,
+    "max": 327.8029999732971
+  }
+}

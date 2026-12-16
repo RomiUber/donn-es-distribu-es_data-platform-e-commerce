@@ -1,42 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="880" viewBox="0 0 1200 880" role="img" aria-labelledby="title desc">
-  <title id="title">Architecture de la plateforme e-commerce</title>
-  <desc id="desc">Le générateur alimente Cassandra, CockroachDB et Kafka. Cassandra et CockroachDB alimentent Bronze, qui alimente Spark Batch. Kafka alimente Spark Structured Streaming et un archivage prévu en Bronze. Les deux traitements alimentent Silver, puis Gold et les requêtes.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1040" viewBox="0 0 1500 1040" role="img" aria-labelledby="titre description">
+  <title id="titre">Architecture actuelle de la plateforme e-commerce</title>
+  <desc id="description">Le générateur produit les fichiers historiques et les événements Kafka. Les fichiers alimentent Cassandra, CockroachDB et le parcours batch Bronze, Spark, Silver, Gold. Kafka alimente en parallèle l'archive Bronze streaming et Spark Structured Streaming, puis Silver streaming et Gold streaming. Les deux parcours du lakehouse sont actuellement distincts.</desc>
   <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#435772"/></marker>
+    <marker id="fleche" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#435772"/></marker>
   </defs>
-  <rect width="1200" height="880" fill="#fff"/>
-  <g fill="none" stroke="#435772" stroke-width="2.5" marker-end="url(#arrow)">
-    <path d="M600 90 V120 H195 V165"/><path d="M600 90 V165"/><path d="M600 90 V120 H1000 V165"/>
-    <path d="M195 235 V285 H440 V330"/><path d="M600 235 V285 H440 V330"/>
-    <path d="M440 400 V465"/><path d="M1000 235 V465"/>
-    <path d="M1000 235 V300 H565 V365" stroke-dasharray="8 7"/>
-    <path d="M440 535 V575 H600 V610"/><path d="M1000 535 V575 H600 V610"/>
-    <path d="M600 680 V725"/><path d="M600 785 V820"/>
+  <rect width="1500" height="1040" fill="#ffffff"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="750" y="46" fill="#172640" font-size="28" font-weight="bold">Architecture actuelle de la plateforme e-commerce</text>
+    <text x="375" y="207" fill="#566477" font-size="19" font-weight="bold">PARCOURS HISTORIQUE — BATCH</text>
+    <text x="1125" y="207" fill="#566477" font-size="19" font-weight="bold">PARCOURS EN CONTINU — STREAMING</text>
   </g>
-  <g fill="#f2f6ff" stroke="#536c99" stroke-width="2">
-    <rect x="475" y="30" width="250" height="60" rx="8"/>
-    <rect x="65" y="165" width="260" height="70" rx="8"/>
-    <rect x="410" y="165" width="380" height="70" rx="8"/>
-    <rect x="865" y="165" width="270" height="70" rx="8"/>
-    <rect x="315" y="330" width="250" height="70" rx="8"/>
-    <rect x="315" y="465" width="250" height="70" rx="8"/>
-    <rect x="825" y="465" width="350" height="70" rx="8"/>
-    <rect x="440" y="610" width="320" height="70" rx="8"/>
-    <rect x="440" y="725" width="320" height="60" rx="8"/>
-    <rect x="460" y="820" width="280" height="50" rx="8"/>
+  <g fill="none" stroke="#435772" stroke-width="2.5" marker-end="url(#fleche)">
+    <path d="M750 135 V160 H375 V235"/>
+    <path d="M750 135 V160 H1125 V235"/>
+    <path d="M375 305 V325 H175 V355"/>
+    <path d="M375 305 V325 H470 V355"/>
+    <path d="M375 305 V325 H15 V540 H185"/>
+    <path d="M330 575 V615"/>
+    <path d="M330 675 V715"/>
+    <path d="M330 785 V825"/>
+    <path d="M1125 305 V335 H945 V380"/>
+    <path d="M1125 305 V505"/>
+    <path d="M1125 575 V615"/>
+    <path d="M1125 685 V725"/>
+  </g>
+  <g stroke="#536c99" stroke-width="2">
+    <rect x="590" y="75" width="320" height="60" rx="8" fill="#eef3ff"/>
+    <rect x="230" y="235" width="290" height="70" rx="8" fill="#eef3ff"/>
+    <rect x="45" y="355" width="260" height="70" rx="8" fill="#eef3ff"/>
+    <rect x="330" y="355" width="280" height="70" rx="8" fill="#eef3ff"/>
+    <rect x="185" y="505" width="290" height="70" rx="8" fill="#fbe9d1"/>
+    <rect x="185" y="615" width="290" height="60" rx="8" fill="#eef3ff"/>
+    <rect x="185" y="715" width="290" height="70" rx="8" fill="#edf1f5"/>
+    <rect x="185" y="825" width="290" height="70" rx="8" fill="#fff3c4"/>
+    <rect x="980" y="235" width="290" height="70" rx="8" fill="#eef3ff"/>
+    <rect x="795" y="380" width="300" height="70" rx="8" fill="#fbe9d1"/>
+    <rect x="945" y="505" width="360" height="70" rx="8" fill="#eef3ff"/>
+    <rect x="945" y="615" width="360" height="70" rx="8" fill="#edf1f5"/>
+    <rect x="945" y="725" width="360" height="70" rx="8" fill="#fff3c4"/>
   </g>
   <g font-family="Arial, sans-serif" font-size="20" fill="#172640" text-anchor="middle">
-    <text x="600" y="67">Générateur de données</text>
-    <text x="195" y="207">Cassandra : interactions</text>
-    <text x="600" y="207">CockroachDB : commandes et paiements</text>
-    <text x="1000" y="207">Kafka : événements</text>
-    <text x="440" y="372">Bronze : données brutes</text>
-    <text x="440" y="507">Spark Batch</text>
-    <text x="1000" y="507">Spark Structured Streaming</text>
-    <text x="600" y="652">Silver : données nettoyées</text>
-    <text x="600" y="763">Gold : indicateurs métier</text>
-    <text x="600" y="852">Requêtes et résultats</text>
+    <text x="750" y="112">Générateur de données</text>
+    <text x="375" y="277">Fichiers CSV historiques</text>
+    <text x="175" y="397">Cassandra : interactions</text>
+    <text x="470" y="384">CockroachDB :</text><text x="470" y="409">commandes et paiements</text>
+    <text x="330" y="547">Bronze batch : données brutes</text>
+    <text x="330" y="652">Spark Batch</text>
+    <text x="330" y="757">Silver batch : données nettoyées</text>
+    <text x="330" y="867">Gold batch : indicateurs</text>
+    <text x="1125" y="263">Kafka : événements</text><text x="1125" y="288" font-size="16">clicks · orders · payments</text>
+    <text x="945" y="409">Bronze streaming :</text><text x="945" y="434">archive brute Kafka</text>
+    <text x="1125" y="547">Spark Structured Streaming</text>
+    <text x="1125" y="644">Silver streaming :</text><text x="1125" y="669">données contrôlées</text>
+    <text x="1125" y="754">Gold streaming :</text><text x="1125" y="779">agrégats temporels</text>
   </g>
-  <rect x="653" y="286" width="270" height="28" fill="#fff"/>
-  <text x="788" y="306" font-family="Arial, sans-serif" font-size="18" fill="#435772" text-anchor="middle">Archivage à mettre en place</text>
+  <g font-family="Arial, sans-serif" fill="#566477" font-size="16" text-anchor="middle">
+    <text x="750" y="955">Les parcours batch et streaming sont actuellement séparés ; leur rapprochement reste à réaliser.</text>
+    <text x="750" y="981">Les exports Cassandra et CockroachDB vers Bronze batch restent également à réaliser.</text>
+  </g>
 </svg>
