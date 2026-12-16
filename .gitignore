@@ -1,0 +1,17 @@
+# Données et flux générés localement
+donnees_brutes/
+donnees_*/
+flux/
+
+# Environnements et secrets
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+
+# Résultats volumineux et état local des traitements
+*.parquet
+checkpoints/
+spark-warehouse/
