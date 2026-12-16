@@ -1,0 +1,241 @@
+{
+  "configuration": {
+    "master": "local[2]",
+    "spark": "3.5.3",
+    "shuffle_partitions": 8,
+    "aqe": false,
+    "auto_broadcast": false,
+    "repetitions": 3,
+    "volume_demi": 248775,
+    "volume_total": 497250,
+    "lignes_produit_chaud": 198945
+  },
+  "essais": [
+    {
+      "nom": "jointure_demi_reference",
+      "durees_s": [
+        3.062,
+        3.821,
+        3.21
+      ],
+      "mediane_s": 3.21,
+      "metriques_par_repetition": [
+        {
+          "shuffle_read_octets": 1041729,
+          "shuffle_write_octets": 1041729,
+          "nombre_taches": 19,
+          "tache_mediane_ms": 167,
+          "tache_max_ms": 781
+        },
+        {
+          "shuffle_read_octets": 1041729,
+          "shuffle_write_octets": 1041729,
+          "nombre_taches": 119,
+          "tache_mediane_ms": 22,
+          "tache_max_ms": 588
+        },
+        {
+          "shuffle_read_octets": 1041729,
+          "shuffle_write_octets": 1041729,
+          "nombre_taches": 119,
+          "tache_mediane_ms": 23,
+          "tache_max_ms": 233
+        }
+      ]
+    },
+    {
+      "nom": "jointure_demi_broadcast",
+      "durees_s": [
+        1.6,
+        3.156,
+        3.98
+      ],
+      "mediane_s": 3.156,
+      "metriques_par_repetition": [
+        {
+          "shuffle_read_octets": 889,
+          "shuffle_write_octets": 889,
+          "nombre_taches": 11,
+          "tache_mediane_ms": 28,
+          "tache_max_ms": 858
+        },
+        {
+          "shuffle_read_octets": 889,
+          "shuffle_write_octets": 889,
+          "nombre_taches": 111,
+          "tache_mediane_ms": 22,
+          "tache_max_ms": 388
+        },
+        {
+          "shuffle_read_octets": 889,
+          "shuffle_write_octets": 889,
+          "nombre_taches": 111,
+          "tache_mediane_ms": 26,
+          "tache_max_ms": 1044
+        }
+      ]
+    },
+    {
+      "nom": "jointure_total_reference",
+      "durees_s": [
+        2.024,
+        3.298,
+        5.152
+      ],
+      "mediane_s": 3.298,
+      "metriques_par_repetition": [
+        {
+          "shuffle_read_octets": 2066455,
+          "shuffle_write_octets": 2066455,
+          "nombre_taches": 19,
+          "tache_mediane_ms": 181,
+          "tache_max_ms": 563
+        },
+        {
+          "shuffle_read_octets": 2066455,
+          "shuffle_write_octets": 2066455,
+          "nombre_taches": 119,
+          "tache_mediane_ms": 18,
+          "tache_max_ms": 461
+        },
+        {
+          "shuffle_read_octets": 2066455,
+          "shuffle_write_octets": 2066455,
+          "nombre_taches": 119,
+          "tache_mediane_ms": 22,
+          "tache_max_ms": 803
+        }
+      ]
+    },
+    {
+      "nom": "jointure_total_broadcast",
+      "durees_s": [
+        1.099,
+        3.473,
+        2.36
+      ],
+      "mediane_s": 2.36,
+      "metriques_par_repetition": [
+        {
+          "shuffle_read_octets": 888,
+          "shuffle_write_octets": 888,
+          "nombre_taches": 11,
+          "tache_mediane_ms": 23,
+          "tache_max_ms": 550
+        },
+        {
+          "shuffle_read_octets": 888,
+          "shuffle_write_octets": 888,
+          "nombre_taches": 111,
+          "tache_mediane_ms": 28,
+          "tache_max_ms": 375
+        },
+        {
+          "shuffle_read_octets": 888,
+          "shuffle_write_octets": 888,
+          "nombre_taches": 111,
+          "tache_mediane_ms": 17,
+          "tache_max_ms": 240
+        }
+      ]
+    },
+    {
+      "nom": "skew_donnees_initiales",
+      "durees_s": [
+        0.877,
+        1.333,
+        1.331
+      ],
+      "mediane_s": 1.331,
+      "metriques_par_repetition": [
+        {
+          "shuffle_read_octets": 2052776,
+          "shuffle_write_octets": 2052776,
+          "nombre_taches": 10,
+          "tache_mediane_ms": 86.5,
+          "tache_max_ms": 322
+        },
+        {
+          "shuffle_read_octets": 2052776,
+          "shuffle_write_octets": 2052776,
+          "nombre_taches": 60,
+          "tache_mediane_ms": 14.0,
+          "tache_max_ms": 264
+        },
+        {
+          "shuffle_read_octets": 2052776,
+          "shuffle_write_octets": 2052776,
+          "nombre_taches": 60,
+          "tache_mediane_ms": 16.5,
+          "tache_max_ms": 269
+        }
+      ]
+    },
+    {
+      "nom": "skew_desequilibre_reference",
+      "durees_s": [
+        0.572,
+        1.637,
+        1.506
+      ],
+      "mediane_s": 1.506,
+      "metriques_par_repetition": [
+        {
+          "shuffle_read_octets": 1550718,
+          "shuffle_write_octets": 1550718,
+          "nombre_taches": 10,
+          "tache_mediane_ms": 25.0,
+          "tache_max_ms": 305
+        },
+        {
+          "shuffle_read_octets": 1550718,
+          "shuffle_write_octets": 1550718,
+          "nombre_taches": 60,
+          "tache_mediane_ms": 20.5,
+          "tache_max_ms": 324
+        },
+        {
+          "shuffle_read_octets": 1550718,
+          "shuffle_write_octets": 1550718,
+          "nombre_taches": 60,
+          "tache_mediane_ms": 14.0,
+          "tache_max_ms": 390
+        }
+      ]
+    },
+    {
+      "nom": "skew_desequilibre_salage",
+      "durees_s": [
+        1.832,
+        1.405,
+        1.722
+      ],
+      "mediane_s": 1.722,
+      "metriques_par_repetition": [
+        {
+          "shuffle_read_octets": 3318836,
+          "shuffle_write_octets": 3318836,
+          "nombre_taches": 18,
+          "tache_mediane_ms": 111.5,
+          "tache_max_ms": 642
+        },
+        {
+          "shuffle_read_octets": 3318836,
+          "shuffle_write_octets": 3318836,
+          "nombre_taches": 68,
+          "tache_mediane_ms": 13.0,
+          "tache_max_ms": 362
+        },
+        {
+          "shuffle_read_octets": 3318836,
+          "shuffle_write_octets": 3318836,
+          "nombre_taches": 68,
+          "tache_mediane_ms": 16.0,
+          "tache_max_ms": 438
+        }
+      ]
+    }
+  ],
+  "equivalence": "Jointures et agrégations skew comparées : résultats identiques.",
+  "eventlog_local": "/projet/donnees_lakehouse/spark_eventlogs/run_1797426473307342108"
+}

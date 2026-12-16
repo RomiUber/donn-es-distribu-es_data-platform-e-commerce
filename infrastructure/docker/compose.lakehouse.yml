@@ -1,0 +1,17 @@
+name: ecommerce-lakehouse
+services:
+  spark:
+    image: quay.io/jupyter/pyspark-notebook:spark-3.5.3
+    working_dir: /projet
+    volumes:
+      - ../../:/projet
+    ports:
+      - "127.0.0.1:4040:4040"
+    entrypoint: ["spark-submit"]
+    command:
+      - --master
+      - local[2]
+      - --packages
+      - io.delta:delta-spark_2.12:3.3.2
+      - /projet/lakehouse/pipeline.py
+

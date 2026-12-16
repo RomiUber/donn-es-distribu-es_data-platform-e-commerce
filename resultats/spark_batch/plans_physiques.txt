@@ -1,0 +1,103 @@
+
+### jointure_demi_reference
+*(6) HashAggregate(keys=[categorie#32], functions=[count(1)], output=[categorie#32, count#458L])
++- Exchange hashpartitioning(categorie#32, 8), ENSURE_REQUIREMENTS, [plan_id=316]
+   +- *(5) HashAggregate(keys=[categorie#32], functions=[partial_count(1)], output=[categorie#32, count#902L])
+      +- *(5) Project [categorie#32]
+         +- *(5) SortMergeJoin [product_id#1], [product_id#31], Inner
+            :- *(2) Sort [product_id#1 ASC NULLS FIRST], false, 0
+            :  +- Exchange hashpartitioning(product_id#1, 8), ENSURE_REQUIREMENTS, [plan_id=298]
+            :     +- *(1) Project [product_id#1]
+            :        +- *(1) Filter ((pmod(xxhash64(event_id#3, 42), 2) = 0) AND isnotnull(product_id#1))
+            :           +- *(1) ColumnarToRow
+            :              +- FileScan parquet [product_id#1,event_id#3] Batched: true, DataFilters: [(pmod(xxhash64(event_id#3, 42), 2) = 0), isnotnull(product_id#1)], Format: Parquet, Location: PreparedDeltaFileIndex(1 paths)[file:/projet/donnees_lakehouse/silver/interactions], PartitionFilters: [], PushedFilters: [IsNotNull(product_id)], ReadSchema: struct<product_id:string,event_id:string>
+            +- *(4) Sort [product_id#31 ASC NULLS FIRST], false, 0
+               +- Exchange hashpartitioning(product_id#31, 8), ENSURE_REQUIREMENTS, [plan_id=307]
+                  +- *(3) Filter isnotnull(product_id#31)
+                     +- *(3) ColumnarToRow
+                        +- FileScan parquet [product_id#31,categorie#32] Batched: true, DataFilters: [isnotnull(product_id#31)], Format: Parquet, Location: PreparedDeltaFileIndex(1 paths)[file:/projet/donnees_lakehouse/silver/produits], PartitionFilters: [], PushedFilters: [IsNotNull(product_id)], ReadSchema: struct<product_id:string,categorie:string>
+
+
+
+### jointure_demi_broadcast
+*(3) HashAggregate(keys=[categorie#32], functions=[count(1)], output=[categorie#32, count#1242L])
++- Exchange hashpartitioning(categorie#32, 8), ENSURE_REQUIREMENTS, [plan_id=741]
+   +- *(2) HashAggregate(keys=[categorie#32], functions=[partial_count(1)], output=[categorie#32, count#1400L])
+      +- *(2) Project [categorie#32]
+         +- *(2) BroadcastHashJoin [product_id#1], [product_id#31], Inner, BuildRight, false
+            :- *(2) Project [product_id#1]
+            :  +- *(2) Filter ((pmod(xxhash64(event_id#3, 42), 2) = 0) AND isnotnull(product_id#1))
+            :     +- *(2) ColumnarToRow
+            :        +- FileScan parquet [product_id#1,event_id#3] Batched: true, DataFilters: [(pmod(xxhash64(event_id#3, 42), 2) = 0), isnotnull(product_id#1)], Format: Parquet, Location: PreparedDeltaFileIndex(1 paths)[file:/projet/donnees_lakehouse/silver/interactions], PartitionFilters: [], PushedFilters: [IsNotNull(product_id)], ReadSchema: struct<product_id:string,event_id:string>
+            +- BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=735]
+               +- *(1) Filter isnotnull(product_id#31)
+                  +- *(1) ColumnarToRow
+                     +- FileScan parquet [product_id#31,categorie#32] Batched: true, DataFilters: [isnotnull(product_id#31)], Format: Parquet, Location: PreparedDeltaFileIndex(1 paths)[file:/projet/donnees_lakehouse/silver/produits], PartitionFilters: [], PushedFilters: [IsNotNull(product_id)], ReadSchema: struct<product_id:string,categorie:string>
+
+
+
+### jointure_total_reference
+*(6) HashAggregate(keys=[categorie#32], functions=[count(1)], output=[categorie#32, count#1774L])
++- Exchange hashpartitioning(categorie#32, 8), ENSURE_REQUIREMENTS, [plan_id=1140]
+   +- *(5) HashAggregate(keys=[categorie#32], functions=[partial_count(1)], output=[categorie#32, count#1932L])
+      +- *(5) Project [categorie#32]
+         +- *(5) SortMergeJoin [product_id#1], [product_id#31], Inner
+            :- *(2) Sort [product_id#1 ASC NULLS FIRST], false, 0
+            :  +- Exchange hashpartitioning(product_id#1, 8), ENSURE_REQUIREMENTS, [plan_id=1122]
+            :     +- *(1) Filter isnotnull(product_id#1)
+            :        +- *(1) ColumnarToRow
+            :           +- FileScan parquet [product_id#1] Batched: true, DataFilters: [isnotnull(product_id#1)], Format: Parquet, Location: PreparedDeltaFileIndex(1 paths)[file:/projet/donnees_lakehouse/silver/interactions], PartitionFilters: [], PushedFilters: [IsNotNull(product_id)], ReadSchema: struct<product_id:string>
+            +- *(4) Sort [product_id#31 ASC NULLS FIRST], false, 0
+               +- Exchange hashpartitioning(product_id#31, 8), ENSURE_REQUIREMENTS, [plan_id=1131]
+                  +- *(3) Filter isnotnull(product_id#31)
+                     +- *(3) ColumnarToRow
+                        +- FileScan parquet [product_id#31,categorie#32] Batched: true, DataFilters: [isnotnull(product_id#31)], Format: Parquet, Location: PreparedDeltaFileIndex(1 paths)[file:/projet/donnees_lakehouse/silver/produits], PartitionFilters: [], PushedFilters: [IsNotNull(product_id)], ReadSchema: struct<product_id:string,categorie:string>
+
+
+
+### jointure_total_broadcast
+*(3) HashAggregate(keys=[categorie#32], functions=[count(1)], output=[categorie#32, count#2272L])
++- Exchange hashpartitioning(categorie#32, 8), ENSURE_REQUIREMENTS, [plan_id=1553]
+   +- *(2) HashAggregate(keys=[categorie#32], functions=[partial_count(1)], output=[categorie#32, count#2430L])
+      +- *(2) Project [categorie#32]
+         +- *(2) BroadcastHashJoin [product_id#1], [product_id#31], Inner, BuildRight, false
+            :- *(2) Filter isnotnull(product_id#1)
+            :  +- *(2) ColumnarToRow
+            :     +- FileScan parquet [product_id#1] Batched: true, DataFilters: [isnotnull(product_id#1)], Format: Parquet, Location: PreparedDeltaFileIndex(1 paths)[file:/projet/donnees_lakehouse/silver/interactions], PartitionFilters: [], PushedFilters: [IsNotNull(product_id)], ReadSchema: struct<product_id:string>
+            +- BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=1547]
+               +- *(1) Filter isnotnull(product_id#31)
+                  +- *(1) ColumnarToRow
+                     +- FileScan parquet [product_id#31,categorie#32] Batched: true, DataFilters: [isnotnull(product_id#31)], Format: Parquet, Location: PreparedDeltaFileIndex(1 paths)[file:/projet/donnees_lakehouse/silver/produits], PartitionFilters: [], PushedFilters: [IsNotNull(product_id)], ReadSchema: struct<product_id:string,categorie:string>
+
+
+
+### skew_donnees_initiales
+*(2) HashAggregate(keys=[product_id#1], functions=[count(1)], output=[product_id#1, count#2853L])
++- *(2) HashAggregate(keys=[product_id#1], functions=[partial_count(1)], output=[product_id#1, count#3508L])
+   +- Exchange hashpartitioning(product_id#1, 8), REPARTITION_BY_NUM, [plan_id=1937]
+      +- *(1) ColumnarToRow
+         +- FileScan parquet [product_id#1] Batched: true, DataFilters: [], Format: Parquet, Location: PreparedDeltaFileIndex(1 paths)[file:/projet/donnees_lakehouse/silver/interactions], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<product_id:string>
+
+
+
+### skew_desequilibre_reference
+*(2) HashAggregate(keys=[product_id#2763], functions=[count(1)], output=[product_id#2763, count#3740L])
++- *(2) HashAggregate(keys=[product_id#2763], functions=[partial_count(1)], output=[product_id#2763, count#3850L])
+   +- Exchange hashpartitioning(product_id#2763, 8), REPARTITION_BY_NUM, [plan_id=2121]
+      +- *(1) Project [CASE WHEN (pmod(xxhash64(event_id#3, 42), 10) < 4) THEN PRODUIT_CHAUD ELSE product_id#1 END AS product_id#2763]
+         +- *(1) ColumnarToRow
+            +- FileScan parquet [product_id#1,event_id#3] Batched: true, DataFilters: [], Format: Parquet, Location: PreparedDeltaFileIndex(1 paths)[file:/projet/donnees_lakehouse/silver/interactions], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<product_id:string,event_id:string>
+
+
+
+### skew_desequilibre_salage
+*(3) HashAggregate(keys=[product_id#2763], functions=[sum(count#4087L)], output=[product_id#2763, count#4095L])
++- Exchange hashpartitioning(product_id#2763, 8), ENSURE_REQUIREMENTS, [plan_id=2337]
+   +- *(2) HashAggregate(keys=[product_id#2763], functions=[partial_sum(count#4087L)], output=[product_id#2763, sum#4205L])
+      +- *(2) HashAggregate(keys=[product_id#2763, sel#4079L], functions=[count(1)], output=[product_id#2763, count#4087L])
+         +- *(2) HashAggregate(keys=[product_id#2763, sel#4079L], functions=[partial_count(1)], output=[product_id#2763, sel#4079L, count#4207L])
+            +- Exchange hashpartitioning(product_id#2763, sel#4079L, 8), REPARTITION_BY_NUM, [plan_id=2331]
+               +- *(1) Project [CASE WHEN (pmod(xxhash64(event_id#3, 42), 10) < 4) THEN PRODUIT_CHAUD ELSE product_id#1 END AS product_id#2763, pmod(xxhash64(event_id#3, 42), 8) AS sel#4079L]
+                  +- *(1) ColumnarToRow
+                     +- FileScan parquet [product_id#1,event_id#3] Batched: true, DataFilters: [], Format: Parquet, Location: PreparedDeltaFileIndex(1 paths)[file:/projet/donnees_lakehouse/silver/interactions], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<product_id:string,event_id:string>
+
