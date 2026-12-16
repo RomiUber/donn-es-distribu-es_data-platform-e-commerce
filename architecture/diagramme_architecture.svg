@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1040" viewBox="0 0 1500 1040" role="img" aria-labelledby="titre description">
   <title id="titre">Architecture actuelle de la plateforme e-commerce</title>
-  <desc id="description">Le générateur produit les fichiers historiques et les événements Kafka. Les fichiers alimentent Cassandra, CockroachDB et le parcours batch Bronze, Spark, Silver, Gold. Kafka alimente en parallèle l'archive Bronze streaming et Spark Structured Streaming, puis Silver streaming et Gold streaming. Les deux parcours du lakehouse sont actuellement distincts.</desc>
+  <desc id="description">Le générateur produit les fichiers historiques et les événements Kafka. Les fichiers alimentent Cassandra, CockroachDB et le parcours batch. Les bases sont également exportées vers Bronze batch. Kafka alimente en parallèle l'archive Bronze streaming et Spark Structured Streaming, puis Silver streaming et Gold streaming. Les parcours du lakehouse restent distincts.</desc>
   <defs>
     <marker id="fleche" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#435772"/></marker>
   </defs>
@@ -16,6 +16,8 @@
     <path d="M375 305 V325 H175 V355"/>
     <path d="M375 305 V325 H470 V355"/>
     <path d="M375 305 V325 H15 V540 H185"/>
+    <path d="M175 425 V465 H260 V505"/>
+    <path d="M470 425 V465 H400 V505"/>
     <path d="M330 575 V615"/>
     <path d="M330 675 V715"/>
     <path d="M330 785 V825"/>
@@ -56,6 +58,6 @@
   </g>
   <g font-family="Arial, sans-serif" fill="#566477" font-size="16" text-anchor="middle">
     <text x="750" y="955">Les parcours batch et streaming sont actuellement séparés ; leur rapprochement reste à réaliser.</text>
-    <text x="750" y="981">Les exports Cassandra et CockroachDB vers Bronze batch restent également à réaliser.</text>
+    <text x="750" y="981">Les exports des bases alimentent un parcours batch distinct de celui des CSV historiques.</text>
   </g>
 </svg>

@@ -1,5 +1,10 @@
 """Recalcule indépendamment les trois indicateurs et compare les tables Gold."""
+import argparse
 from pyspark.sql import SparkSession, functions as F
+
+parser = argparse.ArgumentParser()
+parser.add_argument('--base', default='/projet/donnees_lakehouse')
+args = parser.parse_args()
 
 spark = (SparkSession.builder.appName('verification-indicateurs')
          .config('spark.sql.extensions', 'io.delta.sql.DeltaSparkSessionExtension')
@@ -8,7 +13,7 @@ spark = (SparkSession.builder.appName('verification-indicateurs')
          .config('spark.sql.shuffle.partitions', '8')
          .getOrCreate())
 spark.sparkContext.setLogLevel('ERROR')
-base = '/projet/donnees_lakehouse'
+base = args.base.rstrip('/')
 for table in ['commandes', 'paiements', 'interactions']:
     spark.read.format('delta').load(f'{base}/silver/{table}').createOrReplaceTempView(table)
 queries = {

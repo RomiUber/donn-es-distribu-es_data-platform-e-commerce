@@ -5,7 +5,13 @@ from pyspark.sql import SparkSession, functions as F, Window
 parser = argparse.ArgumentParser()
 parser.add_argument('--source', default='/projet/donnees_brutes')
 parser.add_argument('--sortie', default='/projet/donnees_lakehouse')
+parser.add_argument('--bronze-bases', help='Racine des tables Bronze issues des bases')
+parser.add_argument('--extraction-id', help='Identifiant de l’extraction à traiter')
 args = parser.parse_args()
+if bool(args.bronze_bases) != bool(args.extraction_id):
+    parser.error('--bronze-bases et --extraction-id doivent être utilisés ensemble')
+if args.bronze_bases and args.sortie.rstrip('/') == '/projet/donnees_lakehouse':
+    parser.error('Choisir une sortie distincte avec --sortie pour préserver le lakehouse historique')
 spark = (SparkSession.builder.appName('ecommerce-lakehouse')
          .config('spark.sql.extensions', 'io.delta.sql.DeltaSparkSessionExtension')
          .config('spark.sql.catalog.spark_catalog', 'org.apache.spark.sql.delta.catalog.DeltaCatalog')
@@ -57,10 +63,15 @@ def type_col(df, mapping):
 
 
 jeux = ['clients', 'produits', 'interactions', 'commandes', 'lignes_commande', 'paiements']
+tables_bases = {'interactions': 'cassandra_interactions', 'commandes': 'cockroachdb_commandes',
+                'lignes_commande': 'cockroachdb_lignes_commande', 'paiements': 'cockroachdb_paiements'}
 for nom in jeux:
-    brut = (spark.read.option('header', 'true').option('inferSchema', 'false')
-            .csv(f'{args.source}/{nom}.csv')
-            .withColumn('_fichier_source', F.input_file_name())
+    if args.bronze_bases and nom in tables_bases:
+        brut = spark.read.format('delta').load(f'{args.bronze_bases}/{tables_bases[nom]}/{args.extraction_id}')
+    else:
+        brut = (spark.read.option('header', 'true').option('inferSchema', 'false')
+                .csv(f'{args.source}/{nom}.csv'))
+    brut = (brut.withColumn('_fichier_source', F.input_file_name())
             .withColumn('_date_ingestion', F.current_timestamp()))
     ecrire(brut, 'bronze', nom)
 

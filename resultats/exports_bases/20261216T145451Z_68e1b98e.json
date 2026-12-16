@@ -1,0 +1,41 @@
+{
+  "extraction_id": "20261216T145451Z_68e1b98e",
+  "tables": {
+    "cassandra_interactions": {
+      "lignes_exportees": 498738,
+      "lignes_bronze": 498738,
+      "cles_distinctes": 498738,
+      "differences_csv_bronze": 0,
+      "lignes_source_sql": null,
+      "destination": "/projet/donnees_lakehouse/bronze_bases/cassandra_interactions/20261216T145451Z_68e1b98e",
+      "sha256": "da99f1bd54c8c813dbe0e0af719f682b4a30aa4f001ed22e6ae2bd93d48ee873"
+    },
+    "cockroachdb_commandes": {
+      "lignes_exportees": 49750,
+      "lignes_bronze": 49750,
+      "cles_distinctes": 49750,
+      "differences_csv_bronze": 0,
+      "lignes_source_sql": 49750,
+      "destination": "/projet/donnees_lakehouse/bronze_bases/cockroachdb_commandes/20261216T145451Z_68e1b98e",
+      "sha256": "aa08dbb3cfa53be8762cdda999ee75cb746595b57dbe7d3372a9dd3eda440b6e"
+    },
+    "cockroachdb_lignes_commande": {
+      "lignes_exportees": 87165,
+      "lignes_bronze": 87165,
+      "cles_distinctes": 87165,
+      "differences_csv_bronze": 0,
+      "lignes_source_sql": 87165,
+      "destination": "/projet/donnees_lakehouse/bronze_bases/cockroachdb_lignes_commande/20261216T145451Z_68e1b98e",
+      "sha256": "1fce9d026846dd5fc5d21e90638e6cdced33eb0a14d5c3f4fcaba6feaa3ea427"
+    },
+    "cockroachdb_paiements": {
+      "lignes_exportees": 49502,
+      "lignes_bronze": 49502,
+      "cles_distinctes": 49502,
+      "differences_csv_bronze": 0,
+      "lignes_source_sql": 49502,
+      "destination": "/projet/donnees_lakehouse/bronze_bases/cockroachdb_paiements/20261216T145451Z_68e1b98e",
+      "sha256": "312dd1aaefc89a4a0200f4f183cbedfa10d60b8126e80d547297c23b1de325d1"
+    }
+  }
+}

@@ -26,7 +26,7 @@ flowchart TD
 
 [Voir l'image de l'architecture actuellement réalisée](diagramme_architecture.svg). Elle distingue les parcours batch et streaming et précise les liens qui restent à construire ; le diagramme ci-dessus représente la proposition initiale.
 
-Le générateur historique fourni produit aussi des fichiers locaux : ils pourront être chargés dans les bases puis exportés vers Bronze. Les modalités précises de chargement, d'export et de rejeu seront documentées lors de leur implémentation. Le flux Kafka est consommé directement par Spark Streaming. Pour permettre son rejeu au-delà de la rétention Kafka, prévoir également son archivage brut en Bronze et tester ce parcours ; une lecture directe de Kafka seule ne fournit pas cet archivage.
+Le générateur historique produit des fichiers locaux, dont certains ont été chargés dans les bases puis exportés vers un parcours Bronze distinct ; les modalités et limites sont décrites dans [le guide des exports](../lakehouse/README_EXPORTS.md). Le flux Kafka est consommé directement par Spark Streaming et archivé séparément en Bronze streaming. Le rapprochement de ces parcours et la vérification d'un rejeu complet restent à réaliser.
 
 Docker Compose héberge les services locaux. Kubernetes est un environnement d'exécution pour l'essai Spark ou les configurations fournies, pas une couche de transformation. CDC n'est pas obligatoire.
 
