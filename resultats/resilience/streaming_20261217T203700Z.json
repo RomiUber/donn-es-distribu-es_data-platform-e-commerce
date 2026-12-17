@@ -1,0 +1,26 @@
+{
+  "execution_utc": "20261217T203700Z",
+  "marqueur": "RESILIENCE13-03ac5750c2e84bbf8ddd87120891d412",
+  "service": "spark-experience12",
+  "topic": "experience12_clicks",
+  "sauvegarde": "donnees_experience12\\bronze\\archive_kafka",
+  "interruption_utc": "2026-12-17T20:37:43.958618+00:00",
+  "message_kafka": {
+    "partition": 0,
+    "offset": 726,
+    "envoi_utc": "2026-12-17T20:37:43.958+00:00",
+    "ack_utc": "2026-12-17T20:37:44.420976+00:00"
+  },
+  "redemarrage_demande_utc": "2026-12-17T20:37:48.502277+00:00",
+  "observation_utc": "2026-12-17T20:39:22.516272+00:00",
+  "secondes_redemarrage_vers_observation": 94.014,
+  "bronze": [
+    {
+      "topic": "experience12_clicks",
+      "partition": 0,
+      "offset": 726,
+      "commit_utc": "2026-12-17T20:39:16.197000+00:00"
+    }
+  ],
+  "verification_offset": true
+}

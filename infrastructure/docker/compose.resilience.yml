@@ -1,0 +1,22 @@
+name: ecommerce-resilience13
+x-node: &node
+  image: cockroachdb/cockroach@sha256:4f6ce1f246b7026d0040506ba51250393558c29f7b9812907e3ca811117d2fb2
+  entrypoint: ["/cockroach/cockroach"]
+  mem_limit: 700m
+services:
+  node1:
+    <<: *node
+    command: start --insecure --listen-addr=0.0.0.0:26257 --advertise-addr=node1:26257 --http-addr=0.0.0.0:8080 --join=node1:26257,node2:26257,node3:26257 --cache=128MiB --max-sql-memory=128MiB
+    volumes: [node1:/cockroach/cockroach-data]
+  node2:
+    <<: *node
+    command: start --insecure --listen-addr=0.0.0.0:26257 --advertise-addr=node2:26257 --http-addr=0.0.0.0:8080 --join=node1:26257,node2:26257,node3:26257 --cache=128MiB --max-sql-memory=128MiB
+    volumes: [node2:/cockroach/cockroach-data]
+  node3:
+    <<: *node
+    command: start --insecure --listen-addr=0.0.0.0:26257 --advertise-addr=node3:26257 --http-addr=0.0.0.0:8080 --join=node1:26257,node2:26257,node3:26257 --cache=128MiB --max-sql-memory=128MiB
+    volumes: [node3:/cockroach/cockroach-data]
+volumes:
+  node1:
+  node2:
+  node3:
