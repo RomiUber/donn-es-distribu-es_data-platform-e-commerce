@@ -5,8 +5,9 @@ import time
 from pathlib import Path
 from pyspark.sql import SparkSession, functions as F, types as T
 
-base = '/projet/donnees_streaming'
+base = os.environ.get('STREAMING_BASE', '/projet/donnees_streaming')
 broker = os.environ.get('KAFKA_BOOTSTRAP', 'kafka:19092')
+prefixe_topics = os.environ.get('KAFKA_TOPIC_PREFIX', '')
 retard = os.environ.get('STREAM_WATERMARK', '2 minutes')
 spark = (SparkSession.builder.appName('ecommerce-streaming')
          .config('spark.sql.extensions', 'io.delta.sql.DeltaSparkSessionExtension')
@@ -31,7 +32,7 @@ def sink(df, nom, couche, output='append'):
 def kafka(topics):
     return (spark.readStream.format('kafka')
             .option('kafka.bootstrap.servers', broker)
-            .option('subscribe', topics)
+            .option('subscribe', ','.join(prefixe_topics + t for t in topics.split(',')))
             .option('startingOffsets', 'earliest')
             .option('failOnDataLoss', 'true').load())
 

@@ -283,7 +283,7 @@ class Sortie:
     def envoyer(self, topic, cle, valeur):
         valeur["ts_envoi"] = datetime.now(timezone.utc).isoformat(timespec="milliseconds")
         if self.a.cible == "kafka":
-            self.p.send(topic, key=cle, value=valeur)
+            self.p.send(os.environ.get('KAFKA_TOPIC_PREFIX', '') + topic, key=cle, value=valeur)
         else:
             self.tampon[topic].append(valeur)
 

@@ -1,0 +1,2842 @@
+{
+  "journal_local": "donnees_lakehouse\\spark_eventlogs\\run_1797426473307342108\\local-1797426475085",
+  "sha256_journal": "3d5ad4f84441f99ab452ed78df7db1aa1c5bff09a66f8f165eb4ebcabac176d7",
+  "methode": "Stages soumis par groupe de jobs, tentatives et taches reussies conservees individuellement.",
+  "stages": [
+    {
+      "groupe": "skew_donnees_initiales_1",
+      "stage_id": 106,
+      "tentative": 0,
+      "nom": "collect at /projet/traitements/batch/benchmark.py:57",
+      "taches": [
+        {
+          "partition": 0,
+          "duree_ms": 318,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 1027319
+        },
+        {
+          "partition": 1,
+          "duree_ms": 322,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 1025457
+        }
+      ],
+      "nombre_taches": 2,
+      "duree_tache_mediane_ms": 320.0,
+      "duree_tache_max_ms": 322,
+      "shuffle_lu_octets": 0,
+      "shuffle_ecrit_octets": 2052776
+    },
+    {
+      "groupe": "skew_donnees_initiales_1",
+      "stage_id": 107,
+      "tentative": 0,
+      "nom": "collect at /projet/traitements/batch/benchmark.py:57",
+      "taches": [
+        {
+          "partition": 0,
+          "duree_ms": 171,
+          "shuffle_lu_octets": 227714,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 1,
+          "duree_ms": 197,
+          "shuffle_lu_octets": 310928,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 2,
+          "duree_ms": 94,
+          "shuffle_lu_octets": 258754,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 3,
+          "duree_ms": 77,
+          "shuffle_lu_octets": 268739,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 5,
+          "duree_ms": 60,
+          "shuffle_lu_octets": 238501,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 4,
+          "duree_ms": 72,
+          "shuffle_lu_octets": 304522,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 6,
+          "duree_ms": 66,
+          "shuffle_lu_octets": 189972,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 7,
+          "duree_ms": 79,
+          "shuffle_lu_octets": 253646,
+          "shuffle_ecrit_octets": 0
+        }
+      ],
+      "nombre_taches": 8,
+      "duree_tache_mediane_ms": 78.0,
+      "duree_tache_max_ms": 197,
+      "shuffle_lu_octets": 2052776,
+      "shuffle_ecrit_octets": 0
+    },
+    {
+      "groupe": "skew_donnees_initiales_2",
+      "stage_id": 109,
+      "tentative": 0,
+      "nom": "collect at /projet/traitements/batch/benchmark.py:57",
+      "taches": [
+        {
+          "partition": 0,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 1,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 3,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 2,
+          "duree_ms": 16,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 4,
+          "duree_ms": 16,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 5,
+          "duree_ms": 15,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 6,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 7,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 8,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 9,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 10,
+          "duree_ms": 22,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 11,
+          "duree_ms": 21,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 12,
+          "duree_ms": 15,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 13,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 14,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 15,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 16,
+          "duree_ms": 11,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 17,
+          "duree_ms": 12,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 19,
+          "duree_ms": 12,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 18,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 20,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 21,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 23,
+          "duree_ms": 11,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 22,
+          "duree_ms": 24,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 24,
+          "duree_ms": 24,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 25,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 27,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 26,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 28,
+          "duree_ms": 12,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 29,
+          "duree_ms": 15,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 30,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 31,
+          "duree_ms": 12,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 32,
+          "duree_ms": 16,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 33,
+          "duree_ms": 15,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 35,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 34,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 36,
+          "duree_ms": 21,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 37,
+          "duree_ms": 23,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 38,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 39,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 40,
+          "duree_ms": 16,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 41,
+          "duree_ms": 16,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 42,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 43,
+          "duree_ms": 15,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 44,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 45,
+          "duree_ms": 15,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 46,
+          "duree_ms": 12,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 47,
+          "duree_ms": 15,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 48,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 49,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        }
+      ],
+      "nombre_taches": 50,
+      "duree_tache_mediane_ms": 14.0,
+      "duree_tache_max_ms": 24,
+      "shuffle_lu_octets": 0,
+      "shuffle_ecrit_octets": 0
+    },
+    {
+      "groupe": "skew_donnees_initiales_2",
+      "stage_id": 110,
+      "tentative": 0,
+      "nom": "collect at /projet/traitements/batch/benchmark.py:57",
+      "taches": [
+        {
+          "partition": 1,
+          "duree_ms": 261,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 1025457
+        },
+        {
+          "partition": 0,
+          "duree_ms": 264,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 1027319
+        }
+      ],
+      "nombre_taches": 2,
+      "duree_tache_mediane_ms": 262.5,
+      "duree_tache_max_ms": 264,
+      "shuffle_lu_octets": 0,
+      "shuffle_ecrit_octets": 2052776
+    },
+    {
+      "groupe": "skew_donnees_initiales_2",
+      "stage_id": 111,
+      "tentative": 0,
+      "nom": "collect at /projet/traitements/batch/benchmark.py:57",
+      "taches": [
+        {
+          "partition": 0,
+          "duree_ms": 33,
+          "shuffle_lu_octets": 227714,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 1,
+          "duree_ms": 43,
+          "shuffle_lu_octets": 310928,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 2,
+          "duree_ms": 40,
+          "shuffle_lu_octets": 258754,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 3,
+          "duree_ms": 40,
+          "shuffle_lu_octets": 268739,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 4,
+          "duree_ms": 38,
+          "shuffle_lu_octets": 304522,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 5,
+          "duree_ms": 37,
+          "shuffle_lu_octets": 238501,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 6,
+          "duree_ms": 29,
+          "shuffle_lu_octets": 189972,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 7,
+          "duree_ms": 34,
+          "shuffle_lu_octets": 253646,
+          "shuffle_ecrit_octets": 0
+        }
+      ],
+      "nombre_taches": 8,
+      "duree_tache_mediane_ms": 37.5,
+      "duree_tache_max_ms": 43,
+      "shuffle_lu_octets": 2052776,
+      "shuffle_ecrit_octets": 0
+    },
+    {
+      "groupe": "skew_donnees_initiales_3",
+      "stage_id": 113,
+      "tentative": 0,
+      "nom": "collect at /projet/traitements/batch/benchmark.py:57",
+      "taches": [
+        {
+          "partition": 0,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 1,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 3,
+          "duree_ms": 11,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 2,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 5,
+          "duree_ms": 11,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 4,
+          "duree_ms": 15,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 7,
+          "duree_ms": 12,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 6,
+          "duree_ms": 16,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 8,
+          "duree_ms": 12,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 9,
+          "duree_ms": 11,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 11,
+          "duree_ms": 19,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 10,
+          "duree_ms": 21,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 12,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 13,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 15,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 14,
+          "duree_ms": 15,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 16,
+          "duree_ms": 12,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 17,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 18,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 19,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 20,
+          "duree_ms": 15,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 21,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 22,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 23,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 24,
+          "duree_ms": 26,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 25,
+          "duree_ms": 27,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 26,
+          "duree_ms": 23,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 27,
+          "duree_ms": 20,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 28,
+          "duree_ms": 15,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 29,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 31,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 30,
+          "duree_ms": 18,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 32,
+          "duree_ms": 18,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 33,
+          "duree_ms": 16,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 34,
+          "duree_ms": 16,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 35,
+          "duree_ms": 18,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 36,
+          "duree_ms": 21,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 37,
+          "duree_ms": 39,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 38,
+          "duree_ms": 46,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 39,
+          "duree_ms": 32,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 40,
+          "duree_ms": 33,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 41,
+          "duree_ms": 35,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 42,
+          "duree_ms": 36,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 43,
+          "duree_ms": 27,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 45,
+          "duree_ms": 16,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 44,
+          "duree_ms": 18,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 46,
+          "duree_ms": 17,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 47,
+          "duree_ms": 17,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 49,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 48,
+          "duree_ms": 16,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        }
+      ],
+      "nombre_taches": 50,
+      "duree_tache_mediane_ms": 15.5,
+      "duree_tache_max_ms": 46,
+      "shuffle_lu_octets": 0,
+      "shuffle_ecrit_octets": 0
+    },
+    {
+      "groupe": "skew_donnees_initiales_3",
+      "stage_id": 114,
+      "tentative": 0,
+      "nom": "collect at /projet/traitements/batch/benchmark.py:57",
+      "taches": [
+        {
+          "partition": 0,
+          "duree_ms": 264,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 1027319
+        },
+        {
+          "partition": 1,
+          "duree_ms": 269,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 1025457
+        }
+      ],
+      "nombre_taches": 2,
+      "duree_tache_mediane_ms": 266.5,
+      "duree_tache_max_ms": 269,
+      "shuffle_lu_octets": 0,
+      "shuffle_ecrit_octets": 2052776
+    },
+    {
+      "groupe": "skew_donnees_initiales_3",
+      "stage_id": 115,
+      "tentative": 0,
+      "nom": "collect at /projet/traitements/batch/benchmark.py:57",
+      "taches": [
+        {
+          "partition": 0,
+          "duree_ms": 40,
+          "shuffle_lu_octets": 227714,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 1,
+          "duree_ms": 47,
+          "shuffle_lu_octets": 310928,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 2,
+          "duree_ms": 41,
+          "shuffle_lu_octets": 258754,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 3,
+          "duree_ms": 38,
+          "shuffle_lu_octets": 268739,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 4,
+          "duree_ms": 37,
+          "shuffle_lu_octets": 304522,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 5,
+          "duree_ms": 38,
+          "shuffle_lu_octets": 238501,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 6,
+          "duree_ms": 29,
+          "shuffle_lu_octets": 189972,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 7,
+          "duree_ms": 32,
+          "shuffle_lu_octets": 253646,
+          "shuffle_ecrit_octets": 0
+        }
+      ],
+      "nombre_taches": 8,
+      "duree_tache_mediane_ms": 38.0,
+      "duree_tache_max_ms": 47,
+      "shuffle_lu_octets": 2052776,
+      "shuffle_ecrit_octets": 0
+    },
+    {
+      "groupe": "skew_desequilibre_reference_1",
+      "stage_id": 118,
+      "tentative": 0,
+      "nom": "collect at /projet/traitements/batch/benchmark.py:57",
+      "taches": [
+        {
+          "partition": 0,
+          "duree_ms": 291,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 775952
+        },
+        {
+          "partition": 1,
+          "duree_ms": 305,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 774766
+        }
+      ],
+      "nombre_taches": 2,
+      "duree_tache_mediane_ms": 298.0,
+      "duree_tache_max_ms": 305,
+      "shuffle_lu_octets": 0,
+      "shuffle_ecrit_octets": 1550718
+    },
+    {
+      "groupe": "skew_desequilibre_reference_1",
+      "stage_id": 119,
+      "tentative": 0,
+      "nom": "collect at /projet/traitements/batch/benchmark.py:57",
+      "taches": [
+        {
+          "partition": 0,
+          "duree_ms": 32,
+          "shuffle_lu_octets": 135850,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 2,
+          "duree_ms": 22,
+          "shuffle_lu_octets": 155219,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 3,
+          "duree_ms": 25,
+          "shuffle_lu_octets": 161176,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 4,
+          "duree_ms": 25,
+          "shuffle_lu_octets": 183503,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 1,
+          "duree_ms": 103,
+          "shuffle_lu_octets": 505412,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 6,
+          "duree_ms": 19,
+          "shuffle_lu_octets": 114020,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 5,
+          "duree_ms": 22,
+          "shuffle_lu_octets": 143244,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 7,
+          "duree_ms": 21,
+          "shuffle_lu_octets": 152294,
+          "shuffle_ecrit_octets": 0
+        }
+      ],
+      "nombre_taches": 8,
+      "duree_tache_mediane_ms": 23.5,
+      "duree_tache_max_ms": 103,
+      "shuffle_lu_octets": 1550718,
+      "shuffle_ecrit_octets": 0
+    },
+    {
+      "groupe": "skew_desequilibre_reference_2",
+      "stage_id": 121,
+      "tentative": 0,
+      "nom": "collect at /projet/traitements/batch/benchmark.py:57",
+      "taches": [
+        {
+          "partition": 1,
+          "duree_ms": 37,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 0,
+          "duree_ms": 37,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 2,
+          "duree_ms": 21,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 3,
+          "duree_ms": 21,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 4,
+          "duree_ms": 19,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 5,
+          "duree_ms": 20,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 6,
+          "duree_ms": 19,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 7,
+          "duree_ms": 16,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 8,
+          "duree_ms": 17,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 9,
+          "duree_ms": 18,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 10,
+          "duree_ms": 19,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 11,
+          "duree_ms": 18,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 12,
+          "duree_ms": 34,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 13,
+          "duree_ms": 33,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 15,
+          "duree_ms": 17,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 14,
+          "duree_ms": 19,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 17,
+          "duree_ms": 20,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 16,
+          "duree_ms": 23,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 18,
+          "duree_ms": 21,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 19,
+          "duree_ms": 22,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 20,
+          "duree_ms": 17,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 21,
+          "duree_ms": 17,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 22,
+          "duree_ms": 16,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 23,
+          "duree_ms": 17,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 24,
+          "duree_ms": 34,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 25,
+          "duree_ms": 35,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 26,
+          "duree_ms": 37,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 27,
+          "duree_ms": 36,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 28,
+          "duree_ms": 29,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 29,
+          "duree_ms": 35,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 30,
+          "duree_ms": 20,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 31,
+          "duree_ms": 17,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 32,
+          "duree_ms": 16,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 33,
+          "duree_ms": 18,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 34,
+          "duree_ms": 20,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 35,
+          "duree_ms": 18,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 36,
+          "duree_ms": 18,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 37,
+          "duree_ms": 34,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 38,
+          "duree_ms": 35,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 39,
+          "duree_ms": 21,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 40,
+          "duree_ms": 19,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 41,
+          "duree_ms": 16,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 42,
+          "duree_ms": 18,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 43,
+          "duree_ms": 17,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 44,
+          "duree_ms": 20,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 45,
+          "duree_ms": 20,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 46,
+          "duree_ms": 20,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 47,
+          "duree_ms": 31,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 48,
+          "duree_ms": 20,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 49,
+          "duree_ms": 21,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        }
+      ],
+      "nombre_taches": 50,
+      "duree_tache_mediane_ms": 20.0,
+      "duree_tache_max_ms": 37,
+      "shuffle_lu_octets": 0,
+      "shuffle_ecrit_octets": 0
+    },
+    {
+      "groupe": "skew_desequilibre_reference_2",
+      "stage_id": 122,
+      "tentative": 0,
+      "nom": "collect at /projet/traitements/batch/benchmark.py:57",
+      "taches": [
+        {
+          "partition": 1,
+          "duree_ms": 317,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 774766
+        },
+        {
+          "partition": 0,
+          "duree_ms": 324,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 775952
+        }
+      ],
+      "nombre_taches": 2,
+      "duree_tache_mediane_ms": 320.5,
+      "duree_tache_max_ms": 324,
+      "shuffle_lu_octets": 0,
+      "shuffle_ecrit_octets": 1550718
+    },
+    {
+      "groupe": "skew_desequilibre_reference_2",
+      "stage_id": 123,
+      "tentative": 0,
+      "nom": "collect at /projet/traitements/batch/benchmark.py:57",
+      "taches": [
+        {
+          "partition": 0,
+          "duree_ms": 29,
+          "shuffle_lu_octets": 135850,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 2,
+          "duree_ms": 32,
+          "shuffle_lu_octets": 155219,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 3,
+          "duree_ms": 31,
+          "shuffle_lu_octets": 161176,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 4,
+          "duree_ms": 34,
+          "shuffle_lu_octets": 183503,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 1,
+          "duree_ms": 130,
+          "shuffle_lu_octets": 505412,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 5,
+          "duree_ms": 33,
+          "shuffle_lu_octets": 143244,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 6,
+          "duree_ms": 28,
+          "shuffle_lu_octets": 114020,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 7,
+          "duree_ms": 30,
+          "shuffle_lu_octets": 152294,
+          "shuffle_ecrit_octets": 0
+        }
+      ],
+      "nombre_taches": 8,
+      "duree_tache_mediane_ms": 31.5,
+      "duree_tache_max_ms": 130,
+      "shuffle_lu_octets": 1550718,
+      "shuffle_ecrit_octets": 0
+    },
+    {
+      "groupe": "skew_desequilibre_reference_3",
+      "stage_id": 125,
+      "tentative": 0,
+      "nom": "collect at /projet/traitements/batch/benchmark.py:57",
+      "taches": [
+        {
+          "partition": 0,
+          "duree_ms": 12,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 1,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 3,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 2,
+          "duree_ms": 16,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 4,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 5,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 6,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 7,
+          "duree_ms": 15,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 8,
+          "duree_ms": 15,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 9,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 11,
+          "duree_ms": 21,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 10,
+          "duree_ms": 23,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 13,
+          "duree_ms": 12,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 12,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 14,
+          "duree_ms": 12,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 15,
+          "duree_ms": 10,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 17,
+          "duree_ms": 10,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 16,
+          "duree_ms": 11,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 18,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 19,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 20,
+          "duree_ms": 11,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 21,
+          "duree_ms": 11,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 23,
+          "duree_ms": 12,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 22,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 25,
+          "duree_ms": 19,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 24,
+          "duree_ms": 19,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 27,
+          "duree_ms": 11,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 26,
+          "duree_ms": 12,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 29,
+          "duree_ms": 11,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 28,
+          "duree_ms": 15,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 30,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 31,
+          "duree_ms": 11,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 33,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 32,
+          "duree_ms": 16,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 35,
+          "duree_ms": 10,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 34,
+          "duree_ms": 16,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 36,
+          "duree_ms": 15,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 37,
+          "duree_ms": 20,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 38,
+          "duree_ms": 20,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 39,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 40,
+          "duree_ms": 12,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 41,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 42,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 43,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 44,
+          "duree_ms": 15,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 45,
+          "duree_ms": 15,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 46,
+          "duree_ms": 15,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 47,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 48,
+          "duree_ms": 15,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 49,
+          "duree_ms": 12,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        }
+      ],
+      "nombre_taches": 50,
+      "duree_tache_mediane_ms": 14.0,
+      "duree_tache_max_ms": 23,
+      "shuffle_lu_octets": 0,
+      "shuffle_ecrit_octets": 0
+    },
+    {
+      "groupe": "skew_desequilibre_reference_3",
+      "stage_id": 126,
+      "tentative": 0,
+      "nom": "collect at /projet/traitements/batch/benchmark.py:57",
+      "taches": [
+        {
+          "partition": 0,
+          "duree_ms": 378,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 775952
+        },
+        {
+          "partition": 1,
+          "duree_ms": 390,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 774766
+        }
+      ],
+      "nombre_taches": 2,
+      "duree_tache_mediane_ms": 384.0,
+      "duree_tache_max_ms": 390,
+      "shuffle_lu_octets": 0,
+      "shuffle_ecrit_octets": 1550718
+    },
+    {
+      "groupe": "skew_desequilibre_reference_3",
+      "stage_id": 127,
+      "tentative": 0,
+      "nom": "collect at /projet/traitements/batch/benchmark.py:57",
+      "taches": [
+        {
+          "partition": 0,
+          "duree_ms": 43,
+          "shuffle_lu_octets": 135850,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 2,
+          "duree_ms": 44,
+          "shuffle_lu_octets": 155219,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 3,
+          "duree_ms": 57,
+          "shuffle_lu_octets": 161176,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 1,
+          "duree_ms": 186,
+          "shuffle_lu_octets": 505412,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 4,
+          "duree_ms": 49,
+          "shuffle_lu_octets": 183503,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 6,
+          "duree_ms": 32,
+          "shuffle_lu_octets": 114020,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 5,
+          "duree_ms": 44,
+          "shuffle_lu_octets": 143244,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 7,
+          "duree_ms": 50,
+          "shuffle_lu_octets": 152294,
+          "shuffle_ecrit_octets": 0
+        }
+      ],
+      "nombre_taches": 8,
+      "duree_tache_mediane_ms": 46.5,
+      "duree_tache_max_ms": 186,
+      "shuffle_lu_octets": 1550718,
+      "shuffle_ecrit_octets": 0
+    },
+    {
+      "groupe": "skew_desequilibre_salage_1",
+      "stage_id": 130,
+      "tentative": 0,
+      "nom": "collect at /projet/traitements/batch/benchmark.py:57",
+      "taches": [
+        {
+          "partition": 1,
+          "duree_ms": 627,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 1626086
+        },
+        {
+          "partition": 0,
+          "duree_ms": 642,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 1627009
+        }
+      ],
+      "nombre_taches": 2,
+      "duree_tache_mediane_ms": 634.5,
+      "duree_tache_max_ms": 642,
+      "shuffle_lu_octets": 0,
+      "shuffle_ecrit_octets": 3253095
+    },
+    {
+      "groupe": "skew_desequilibre_salage_1",
+      "stage_id": 131,
+      "tentative": 0,
+      "nom": "collect at /projet/traitements/batch/benchmark.py:57",
+      "taches": [
+        {
+          "partition": 0,
+          "duree_ms": 201,
+          "shuffle_lu_octets": 270634,
+          "shuffle_ecrit_octets": 8270
+        },
+        {
+          "partition": 1,
+          "duree_ms": 217,
+          "shuffle_lu_octets": 352415,
+          "shuffle_ecrit_octets": 7853
+        },
+        {
+          "partition": 2,
+          "duree_ms": 111,
+          "shuffle_lu_octets": 280782,
+          "shuffle_ecrit_octets": 8092
+        },
+        {
+          "partition": 3,
+          "duree_ms": 133,
+          "shuffle_lu_octets": 372458,
+          "shuffle_ecrit_octets": 8332
+        },
+        {
+          "partition": 4,
+          "duree_ms": 256,
+          "shuffle_lu_octets": 579917,
+          "shuffle_ecrit_octets": 8498
+        },
+        {
+          "partition": 5,
+          "duree_ms": 221,
+          "shuffle_lu_octets": 570027,
+          "shuffle_ecrit_octets": 8289
+        },
+        {
+          "partition": 7,
+          "duree_ms": 112,
+          "shuffle_lu_octets": 316051,
+          "shuffle_ecrit_octets": 8207
+        },
+        {
+          "partition": 6,
+          "duree_ms": 196,
+          "shuffle_lu_octets": 510811,
+          "shuffle_ecrit_octets": 8200
+        }
+      ],
+      "nombre_taches": 8,
+      "duree_tache_mediane_ms": 198.5,
+      "duree_tache_max_ms": 256,
+      "shuffle_lu_octets": 3253095,
+      "shuffle_ecrit_octets": 65741
+    },
+    {
+      "groupe": "skew_desequilibre_salage_1",
+      "stage_id": 132,
+      "tentative": 0,
+      "nom": "collect at /projet/traitements/batch/benchmark.py:57",
+      "taches": [
+        {
+          "partition": 0,
+          "duree_ms": 58,
+          "shuffle_lu_octets": 8828,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 1,
+          "duree_ms": 66,
+          "shuffle_lu_octets": 7820,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 2,
+          "duree_ms": 30,
+          "shuffle_lu_octets": 7934,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 3,
+          "duree_ms": 30,
+          "shuffle_lu_octets": 8512,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 4,
+          "duree_ms": 26,
+          "shuffle_lu_octets": 9674,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 5,
+          "duree_ms": 22,
+          "shuffle_lu_octets": 7726,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 6,
+          "duree_ms": 23,
+          "shuffle_lu_octets": 7324,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 7,
+          "duree_ms": 21,
+          "shuffle_lu_octets": 7923,
+          "shuffle_ecrit_octets": 0
+        }
+      ],
+      "nombre_taches": 8,
+      "duree_tache_mediane_ms": 28.0,
+      "duree_tache_max_ms": 66,
+      "shuffle_lu_octets": 65741,
+      "shuffle_ecrit_octets": 0
+    },
+    {
+      "groupe": "skew_desequilibre_salage_2",
+      "stage_id": 134,
+      "tentative": 0,
+      "nom": "collect at /projet/traitements/batch/benchmark.py:57",
+      "taches": [
+        {
+          "partition": 0,
+          "duree_ms": 8,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 1,
+          "duree_ms": 8,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 3,
+          "duree_ms": 10,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 2,
+          "duree_ms": 11,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 4,
+          "duree_ms": 9,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 5,
+          "duree_ms": 8,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 6,
+          "duree_ms": 16,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 7,
+          "duree_ms": 16,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 9,
+          "duree_ms": 11,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 8,
+          "duree_ms": 12,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 11,
+          "duree_ms": 9,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 10,
+          "duree_ms": 11,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 12,
+          "duree_ms": 9,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 13,
+          "duree_ms": 21,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 14,
+          "duree_ms": 21,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 15,
+          "duree_ms": 10,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 17,
+          "duree_ms": 11,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 16,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 19,
+          "duree_ms": 9,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 18,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 20,
+          "duree_ms": 11,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 21,
+          "duree_ms": 19,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 22,
+          "duree_ms": 18,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 23,
+          "duree_ms": 8,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 24,
+          "duree_ms": 12,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 25,
+          "duree_ms": 10,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 26,
+          "duree_ms": 10,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 27,
+          "duree_ms": 9,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 29,
+          "duree_ms": 19,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 28,
+          "duree_ms": 20,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 31,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 30,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 32,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 33,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 35,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 34,
+          "duree_ms": 15,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 37,
+          "duree_ms": 11,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 36,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 38,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 39,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 41,
+          "duree_ms": 15,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 40,
+          "duree_ms": 16,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 43,
+          "duree_ms": 26,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 42,
+          "duree_ms": 26,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 44,
+          "duree_ms": 10,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 45,
+          "duree_ms": 9,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 46,
+          "duree_ms": 12,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 47,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 48,
+          "duree_ms": 10,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 49,
+          "duree_ms": 11,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        }
+      ],
+      "nombre_taches": 50,
+      "duree_tache_mediane_ms": 12.0,
+      "duree_tache_max_ms": 26,
+      "shuffle_lu_octets": 0,
+      "shuffle_ecrit_octets": 0
+    },
+    {
+      "groupe": "skew_desequilibre_salage_2",
+      "stage_id": 135,
+      "tentative": 0,
+      "nom": "collect at /projet/traitements/batch/benchmark.py:57",
+      "taches": [
+        {
+          "partition": 1,
+          "duree_ms": 353,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 1626086
+        },
+        {
+          "partition": 0,
+          "duree_ms": 362,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 1627009
+        }
+      ],
+      "nombre_taches": 2,
+      "duree_tache_mediane_ms": 357.5,
+      "duree_tache_max_ms": 362,
+      "shuffle_lu_octets": 0,
+      "shuffle_ecrit_octets": 3253095
+    },
+    {
+      "groupe": "skew_desequilibre_salage_2",
+      "stage_id": 136,
+      "tentative": 0,
+      "nom": "collect at /projet/traitements/batch/benchmark.py:57",
+      "taches": [
+        {
+          "partition": 0,
+          "duree_ms": 48,
+          "shuffle_lu_octets": 270634,
+          "shuffle_ecrit_octets": 8270
+        },
+        {
+          "partition": 1,
+          "duree_ms": 60,
+          "shuffle_lu_octets": 352415,
+          "shuffle_ecrit_octets": 7853
+        },
+        {
+          "partition": 2,
+          "duree_ms": 48,
+          "shuffle_lu_octets": 280782,
+          "shuffle_ecrit_octets": 8092
+        },
+        {
+          "partition": 3,
+          "duree_ms": 58,
+          "shuffle_lu_octets": 372458,
+          "shuffle_ecrit_octets": 8332
+        },
+        {
+          "partition": 4,
+          "duree_ms": 72,
+          "shuffle_lu_octets": 579917,
+          "shuffle_ecrit_octets": 8498
+        },
+        {
+          "partition": 5,
+          "duree_ms": 59,
+          "shuffle_lu_octets": 570027,
+          "shuffle_ecrit_octets": 8289
+        },
+        {
+          "partition": 7,
+          "duree_ms": 42,
+          "shuffle_lu_octets": 316051,
+          "shuffle_ecrit_octets": 8207
+        },
+        {
+          "partition": 6,
+          "duree_ms": 62,
+          "shuffle_lu_octets": 510811,
+          "shuffle_ecrit_octets": 8200
+        }
+      ],
+      "nombre_taches": 8,
+      "duree_tache_mediane_ms": 58.5,
+      "duree_tache_max_ms": 72,
+      "shuffle_lu_octets": 3253095,
+      "shuffle_ecrit_octets": 65741
+    },
+    {
+      "groupe": "skew_desequilibre_salage_2",
+      "stage_id": 137,
+      "tentative": 0,
+      "nom": "collect at /projet/traitements/batch/benchmark.py:57",
+      "taches": [
+        {
+          "partition": 1,
+          "duree_ms": 10,
+          "shuffle_lu_octets": 7820,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 0,
+          "duree_ms": 10,
+          "shuffle_lu_octets": 8828,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 3,
+          "duree_ms": 17,
+          "shuffle_lu_octets": 8512,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 2,
+          "duree_ms": 18,
+          "shuffle_lu_octets": 7934,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 4,
+          "duree_ms": 10,
+          "shuffle_lu_octets": 9674,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 5,
+          "duree_ms": 11,
+          "shuffle_lu_octets": 7726,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 7,
+          "duree_ms": 9,
+          "shuffle_lu_octets": 7923,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 6,
+          "duree_ms": 11,
+          "shuffle_lu_octets": 7324,
+          "shuffle_ecrit_octets": 0
+        }
+      ],
+      "nombre_taches": 8,
+      "duree_tache_mediane_ms": 10.5,
+      "duree_tache_max_ms": 18,
+      "shuffle_lu_octets": 65741,
+      "shuffle_ecrit_octets": 0
+    },
+    {
+      "groupe": "skew_desequilibre_salage_3",
+      "stage_id": 139,
+      "tentative": 0,
+      "nom": "collect at /projet/traitements/batch/benchmark.py:57",
+      "taches": [
+        {
+          "partition": 1,
+          "duree_ms": 11,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 0,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 2,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 3,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 4,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 5,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 6,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 7,
+          "duree_ms": 24,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 8,
+          "duree_ms": 23,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 9,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 10,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 11,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 12,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 13,
+          "duree_ms": 17,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 14,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 15,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 16,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 17,
+          "duree_ms": 12,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 18,
+          "duree_ms": 15,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 19,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 20,
+          "duree_ms": 27,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 22,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 21,
+          "duree_ms": 30,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 23,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 24,
+          "duree_ms": 15,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 25,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 26,
+          "duree_ms": 15,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 27,
+          "duree_ms": 16,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 28,
+          "duree_ms": 17,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 29,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 30,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 31,
+          "duree_ms": 15,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 32,
+          "duree_ms": 16,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 33,
+          "duree_ms": 24,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 34,
+          "duree_ms": 26,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 35,
+          "duree_ms": 15,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 36,
+          "duree_ms": 16,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 37,
+          "duree_ms": 16,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 38,
+          "duree_ms": 19,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 39,
+          "duree_ms": 17,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 40,
+          "duree_ms": 18,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 41,
+          "duree_ms": 17,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 42,
+          "duree_ms": 14,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 43,
+          "duree_ms": 15,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 44,
+          "duree_ms": 16,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 45,
+          "duree_ms": 17,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 46,
+          "duree_ms": 30,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 47,
+          "duree_ms": 26,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 48,
+          "duree_ms": 17,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 49,
+          "duree_ms": 19,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 0
+        }
+      ],
+      "nombre_taches": 50,
+      "duree_tache_mediane_ms": 15.0,
+      "duree_tache_max_ms": 30,
+      "shuffle_lu_octets": 0,
+      "shuffle_ecrit_octets": 0
+    },
+    {
+      "groupe": "skew_desequilibre_salage_3",
+      "stage_id": 140,
+      "tentative": 0,
+      "nom": "collect at /projet/traitements/batch/benchmark.py:57",
+      "taches": [
+        {
+          "partition": 1,
+          "duree_ms": 424,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 1626086
+        },
+        {
+          "partition": 0,
+          "duree_ms": 438,
+          "shuffle_lu_octets": 0,
+          "shuffle_ecrit_octets": 1627009
+        }
+      ],
+      "nombre_taches": 2,
+      "duree_tache_mediane_ms": 431.0,
+      "duree_tache_max_ms": 438,
+      "shuffle_lu_octets": 0,
+      "shuffle_ecrit_octets": 3253095
+    },
+    {
+      "groupe": "skew_desequilibre_salage_3",
+      "stage_id": 141,
+      "tentative": 0,
+      "nom": "collect at /projet/traitements/batch/benchmark.py:57",
+      "taches": [
+        {
+          "partition": 0,
+          "duree_ms": 66,
+          "shuffle_lu_octets": 270634,
+          "shuffle_ecrit_octets": 8270
+        },
+        {
+          "partition": 1,
+          "duree_ms": 86,
+          "shuffle_lu_octets": 352415,
+          "shuffle_ecrit_octets": 7853
+        },
+        {
+          "partition": 2,
+          "duree_ms": 80,
+          "shuffle_lu_octets": 280782,
+          "shuffle_ecrit_octets": 8092
+        },
+        {
+          "partition": 3,
+          "duree_ms": 96,
+          "shuffle_lu_octets": 372458,
+          "shuffle_ecrit_octets": 8332
+        },
+        {
+          "partition": 4,
+          "duree_ms": 102,
+          "shuffle_lu_octets": 579917,
+          "shuffle_ecrit_octets": 8498
+        },
+        {
+          "partition": 5,
+          "duree_ms": 93,
+          "shuffle_lu_octets": 570027,
+          "shuffle_ecrit_octets": 8289
+        },
+        {
+          "partition": 7,
+          "duree_ms": 51,
+          "shuffle_lu_octets": 316051,
+          "shuffle_ecrit_octets": 8207
+        },
+        {
+          "partition": 6,
+          "duree_ms": 87,
+          "shuffle_lu_octets": 510811,
+          "shuffle_ecrit_octets": 8200
+        }
+      ],
+      "nombre_taches": 8,
+      "duree_tache_mediane_ms": 86.5,
+      "duree_tache_max_ms": 102,
+      "shuffle_lu_octets": 3253095,
+      "shuffle_ecrit_octets": 65741
+    },
+    {
+      "groupe": "skew_desequilibre_salage_3",
+      "stage_id": 142,
+      "tentative": 0,
+      "nom": "collect at /projet/traitements/batch/benchmark.py:57",
+      "taches": [
+        {
+          "partition": 0,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 8828,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 1,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 7820,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 3,
+          "duree_ms": 16,
+          "shuffle_lu_octets": 8512,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 2,
+          "duree_ms": 17,
+          "shuffle_lu_octets": 7934,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 5,
+          "duree_ms": 12,
+          "shuffle_lu_octets": 7726,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 4,
+          "duree_ms": 13,
+          "shuffle_lu_octets": 9674,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 7,
+          "duree_ms": 22,
+          "shuffle_lu_octets": 7923,
+          "shuffle_ecrit_octets": 0
+        },
+        {
+          "partition": 6,
+          "duree_ms": 24,
+          "shuffle_lu_octets": 7324,
+          "shuffle_ecrit_octets": 0
+        }
+      ],
+      "nombre_taches": 8,
+      "duree_tache_mediane_ms": 14.5,
+      "duree_tache_max_ms": 24,
+      "shuffle_lu_octets": 65741,
+      "shuffle_ecrit_octets": 0
+    }
+  ]
+}

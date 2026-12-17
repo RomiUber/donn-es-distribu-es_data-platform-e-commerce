@@ -1,0 +1,51 @@
+{
+  "perimetre": "Rapports disponibles dans le fichier local, tous essais et echauffement confondus.",
+  "limite": "Collecte potentiellement incomplete ; lots et scenarios peuvent se chevaucher et les requetes avancent independamment.",
+  "requetes": {
+    "archive_kafka": {
+      "micro_lots_non_vides": 10,
+      "lignes_lues": 2250,
+      "duree_mediane_ms": 44396.0,
+      "duree_max_ms": 87390,
+      "micro_lots_superieurs_a_10s": 10,
+      "debit_median_traitement_lignes_s": 2.869870891879841,
+      "lignes_ecartees_watermark_signalees": 0
+    },
+    "clics_valides": {
+      "micro_lots_non_vides": 9,
+      "lignes_lues": 2150,
+      "duree_mediane_ms": 41048,
+      "duree_max_ms": 62322,
+      "micro_lots_superieurs_a_10s": 9,
+      "debit_median_traitement_lignes_s": 3.6863888469981063,
+      "lignes_ecartees_watermark_signalees": 0
+    },
+    "clics_par_produit_1min": {
+      "micro_lots_non_vides": 7,
+      "lignes_lues": 1750,
+      "duree_mediane_ms": 40235,
+      "duree_max_ms": 77527,
+      "micro_lots_superieurs_a_10s": 7,
+      "debit_median_traitement_lignes_s": 3.6394516559505035,
+      "lignes_ecartees_watermark_signalees": 0
+    },
+    "paiements_valides": {
+      "micro_lots_non_vides": 7,
+      "lignes_lues": 43,
+      "duree_mediane_ms": 50009,
+      "duree_max_ms": 89432,
+      "micro_lots_superieurs_a_10s": 7,
+      "debit_median_traitement_lignes_s": 0.12944774356402,
+      "lignes_ecartees_watermark_signalees": 0
+    },
+    "paiements_5min": {
+      "micro_lots_non_vides": 6,
+      "lignes_lues": 35,
+      "duree_mediane_ms": 48813.5,
+      "duree_max_ms": 66808,
+      "micro_lots_superieurs_a_10s": 6,
+      "debit_median_traitement_lignes_s": 0.15763102031388254,
+      "lignes_ecartees_watermark_signalees": 0
+    }
+  }
+}

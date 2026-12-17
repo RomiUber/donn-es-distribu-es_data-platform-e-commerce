@@ -22,3 +22,5 @@ Pendant la première commande, ouvrir http://localhost:4040 pour voir Spark UI (
 Les plans physiques proviennent de `queryExecution.executedPlan` et montrent les opérateurs de `explain()` : `SortMergeJoin`, `BroadcastHashJoin` et `Exchange`. Une transformation construit un plan sans le lancer ; `collect()` est l'action chronométrée. Les `Exchange` matérialisent les redistributions, et le broadcast diffuse la petite table des produits. Les octets de shuffle agrègent les lectures ou écritures des tâches du groupe de jobs, et les durées des tâches mélangent plusieurs stages : elles ne constituent pas une distribution par partition unique.
 
 Voir [analyse des résultats](../../resultats/spark_batch/ANALYSE.md) pour le protocole, les mesures et leurs limites.
+
+Le script `analyser_stages.py` complète ces résultats à partir du journal d'événements Spark : il regroupe les tâches réussies par stage effectivement soumis et conserve les durées et octets de shuffle par tâche. La commande et les limites sont dans l'analyse des résultats.

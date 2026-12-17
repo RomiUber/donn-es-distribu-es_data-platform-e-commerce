@@ -42,5 +42,40 @@ services:
       - io.delta:delta-spark_2.12:3.3.2,org.apache.spark:spark-sql-kafka-0-10_2.12:3.5.3
       - /projet/traitements/streaming/pipeline.py
 
+  spark-etape11:
+    profiles: [etape11]
+    image: quay.io/jupyter/pyspark-notebook:spark-3.5.3
+    healthcheck:
+      disable: true
+    working_dir: /projet
+    volumes:
+      - ../../:/projet
+    entrypoint: ["spark-submit"]
+    command:
+      - --master
+      - local[2]
+      - --packages
+      - io.delta:delta-spark_2.12:3.3.2
+      - /projet/traitements/streaming/etape11.py
+
+  spark-experience12:
+    profiles: [experience12]
+    image: quay.io/jupyter/pyspark-notebook:spark-3.5.3
+    healthcheck:
+      disable: true
+    working_dir: /projet
+    environment:
+      STREAMING_BASE: /projet/donnees_experience12
+      KAFKA_TOPIC_PREFIX: experience12_
+    volumes:
+      - ../../:/projet
+    entrypoint: ["spark-submit"]
+    command:
+      - --master
+      - local[2]
+      - --packages
+      - io.delta:delta-spark_2.12:3.3.2,org.apache.spark:spark-sql-kafka-0-10_2.12:3.5.3
+      - /projet/traitements/streaming/pipeline.py
+
 volumes:
   kafka_data:

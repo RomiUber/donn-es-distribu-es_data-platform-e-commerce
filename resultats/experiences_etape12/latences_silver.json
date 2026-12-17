@@ -1,0 +1,57 @@
+{
+  "perimetre": "Clics de Silver de la copie etape 9 ; commit Delta moins ts_envoi.",
+  "limite": "Les absents peuvent etre en attente ou exclus par le watermark ; cette lecture ne distingue pas ces causes.",
+  "source_mesures": "resultats\\experiences_etape12\\20261216T154615Z.json",
+  "essais": [
+    {
+      "nom": "echauffement",
+      "attendus": 100,
+      "lignes_silver": 100,
+      "ids_uniques": 100,
+      "manquants": 0,
+      "latence_mediane_s": 60.177,
+      "latence_p95_s": 64.672,
+      "latence_max_s": 64.678
+    },
+    {
+      "nom": "normal_10",
+      "attendus": 200,
+      "lignes_silver": 200,
+      "ids_uniques": 200,
+      "manquants": 0,
+      "latence_mediane_s": 58.279,
+      "latence_p95_s": 66.876,
+      "latence_max_s": 67.826
+    },
+    {
+      "nom": "normal_20",
+      "attendus": 400,
+      "lignes_silver": 400,
+      "ids_uniques": 400,
+      "manquants": 0,
+      "latence_mediane_s": 64.436,
+      "latence_p95_s": 99.995,
+      "latence_max_s": 100.946
+    },
+    {
+      "nom": "pic",
+      "attendus": 1050,
+      "lignes_silver": 1050,
+      "ids_uniques": 1050,
+      "manquants": 0,
+      "latence_mediane_s": 80.388,
+      "latence_p95_s": 90.469,
+      "latence_max_s": 93.479
+    },
+    {
+      "nom": "skew_20",
+      "attendus": 400,
+      "lignes_silver": 400,
+      "ids_uniques": 400,
+      "manquants": 0,
+      "latence_mediane_s": 65.354,
+      "latence_p95_s": 100.307,
+      "latence_max_s": 101.257
+    }
+  ]
+}
